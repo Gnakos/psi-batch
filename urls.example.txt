@@ -1,0 +1,9 @@
+# One URL per line. Blank lines and anything after # are ignored.
+# Keep it to the pages that matter - PSI takes 20-30 seconds each.
+
+https://example.com/
+https://example.com/rooms/
+https://example.com/contact/
+
+# A competitor is worth tracking in the same file
+https://competitor.example/
