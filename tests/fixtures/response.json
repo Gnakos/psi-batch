@@ -1,0 +1,93 @@
+{
+  "captchaResult": "CAPTCHA_NOT_NEEDED",
+  "id": "https://example.com/",
+  "loadingExperience": {
+    "id": "https://example.com/",
+    "metrics": {
+      "CUMULATIVE_LAYOUT_SHIFT_SCORE": {
+        "percentile": 8,
+        "category": "FAST"
+      },
+      "FIRST_CONTENTFUL_PAINT_MS": {
+        "percentile": 2104,
+        "category": "AVERAGE"
+      },
+      "INTERACTION_TO_NEXT_PAINT": {
+        "percentile": 243,
+        "category": "AVERAGE"
+      },
+      "LARGEST_CONTENTFUL_PAINT_MS": {
+        "percentile": 3180,
+        "category": "AVERAGE"
+      },
+      "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
+        "percentile": 912,
+        "category": "AVERAGE"
+      }
+    },
+    "overall_category": "AVERAGE"
+  },
+  "lighthouseResult": {
+    "requestedUrl": "https://example.com/",
+    "finalUrl": "https://example.com/",
+    "lighthouseVersion": "11.0.0",
+    "categories": {
+      "performance": {
+        "id": "performance",
+        "title": "Performance",
+        "score": 0.62
+      }
+    },
+    "audits": {
+      "first-contentful-paint": {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "score": 0.71,
+        "numericValue": 1842.5,
+        "numericUnit": "millisecond",
+        "displayValue": "1.8 s"
+      },
+      "largest-contentful-paint": {
+        "id": "largest-contentful-paint",
+        "score": 0.38,
+        "numericValue": 4120.7,
+        "numericUnit": "millisecond",
+        "displayValue": "4.1 s"
+      },
+      "total-blocking-time": {
+        "id": "total-blocking-time",
+        "score": 0.55,
+        "numericValue": 410,
+        "numericUnit": "millisecond"
+      },
+      "cumulative-layout-shift": {
+        "id": "cumulative-layout-shift",
+        "score": 0.92,
+        "numericValue": 0.0412,
+        "numericUnit": "unitless"
+      },
+      "speed-index": {
+        "id": "speed-index",
+        "score": 0.64,
+        "numericValue": 3200
+      },
+      "interactive": {
+        "id": "interactive",
+        "score": 0.5,
+        "numericValue": 5100
+      },
+      "server-response-time": {
+        "id": "server-response-time",
+        "score": 0.4,
+        "numericValue": 940,
+        "numericUnit": "millisecond"
+      },
+      "uses-long-cache-ttl": {
+        "id": "uses-long-cache-ttl",
+        "score": null,
+        "scoreDisplayMode": "informative"
+      }
+    }
+  },
+  "analysisUTCTimestamp": "2026-06-21T08:14:02.123Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "https://example.com/quiet-page/",
+  "lighthouseResult": {
+    "categories": { "performance": { "score": 0.94 } },
+    "audits": {
+      "largest-contentful-paint": { "numericValue": 1820 },
+      "cumulative-layout-shift": { "numericValue": 0.02 },
+      "total-blocking-time": { "numericValue": 60 }
+    }
+  }
+}
